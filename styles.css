@@ -229,7 +229,9 @@ main{display:grid;place-items:center;width:100%;max-width:none;margin:0;padding:
 /* Phone: no device frame. The grey surface fills the whole screen (and the browser's own bars),
    and the page is locked: no scrolling, no pull-to-refresh, no zoom. */
 @media (max-width:600px),(pointer:coarse) and (max-width:900px){
- html{background:#c9c7c5 url(assets/textures/solid.png);background-size:250px 250px;background-blend-mode:multiply}
+ /* Background colour = the surface's average grey: iOS 26 tints the status bar from it (theme-color is ignored).
+    The tile is the same textured surface, pre-blended, so the page looks unchanged. */
+ html{background:#a2a09f url(assets/textures/surface.webp);background-size:250px 250px}
  body{background:transparent;-webkit-text-size-adjust:100%}
  main{padding:0;height:100%}
  .remote{width:100%;height:100%;min-height:0;border-radius:0;box-shadow:none;background:transparent;align-content:center;

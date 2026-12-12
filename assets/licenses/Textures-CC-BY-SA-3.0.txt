@@ -2,6 +2,7 @@ Textures in assets/textures/
 
 solid.png           "Solid" by Hendrik Lammers
 light-aluminum.png  "Light Aluminum" by Atle Mo
+surface.webp        "Solid" by Hendrik Lammers, pre-blended onto the remote's grey
 
 Both come from Subtle Patterns (subtlepatterns.com, by Atle Mo), in the transparent
 versions published by Transparent Textures (transparenttextures.com, by Mike Hearn).
