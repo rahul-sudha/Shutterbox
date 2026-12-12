@@ -495,6 +495,10 @@ document.addEventListener('keydown',e=>{if(e.repeat||e.metaKey||e.ctrlKey||e.alt
 document.addEventListener('keyup',e=>{const el=target(e.key);if(el&&el._up){e.preventDefault();el._up();}});
 addEventListener('blur',()=>{if(st.af){st.af=false;send(CMD.focusUp).catch(()=>{});render();}});
 
+// ---------- iOS ignores user-scalable=no, so block its pinch gesture (CSS in styles.css handles the rest) ----------
+const noDefault=e=>{if(e.cancelable)e.preventDefault();};
+document.addEventListener('gesturestart',noDefault);document.addEventListener('gesturechange',noDefault);
+
 // ---------- Fit: the whole remote stays on screen; it scales down proportionally, never up ----------
 function fit(){UNIT.style.zoom='';const r=UNIT.getBoundingClientRect(),cw=R.clientWidth-8;
  const z=Math.min(1,cw/r.width,(innerHeight-24)/r.height);UNIT.style.zoom=z<.999?z.toFixed(3):'';}

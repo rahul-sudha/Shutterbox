@@ -216,12 +216,22 @@ html.rm .dot.blue.search{background:#3d8bff;opacity:.6}
 @media (max-width:480px){
 .remote{padding:12px 4px 16px;border-radius:12px}
 }
-html,body{height:100%}
+/* ===== Page */
+/* The page never scrolls: no rubber-banding, no pull-to-refresh, no double-tap zoom (same fix as Bingo Retro) */
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;touch-action:manipulation;-webkit-user-select:none;user-select:none}
 body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#161616;
  background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px);color:#e8e8e5;font:16px/1.5 system-ui,-apple-system,sans-serif}
-main{display:grid;place-items:center;width:100%;padding:12px}
-.remote{width:max-content;max-width:100%;box-shadow:0 20px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.35)}
-@media (max-width:480px),(max-height:700px) and (max-width:600px){
-main{padding:0}
-.remote{width:100%;min-height:100dvh;border-radius:0;align-content:center;box-shadow:none;padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(16px,env(safe-area-inset-bottom))}
+main{display:grid;place-items:center;width:100%;max-width:none;margin:0;padding:24px}
+/* Desktop: the remote as a physical device, thick bezel, tight corners */
+.remote{width:max-content;max-width:100%;padding:30px 34px 36px;border-radius:6px;
+ box-shadow:0 24px 70px rgba(0,0,0,.6),0 2px 6px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(0,0,0,.15)}
+/* Phone: no device frame. The grey surface fills the whole screen (and the browser's own bars),
+   and the page is locked: no scrolling, no pull-to-refresh, no zoom. */
+@media (max-width:600px),(pointer:coarse) and (max-width:900px){
+ html{background:#c9c7c5 url(assets/textures/solid.png);background-size:250px 250px;background-blend-mode:multiply}
+ body{background:transparent;-webkit-text-size-adjust:100%}
+ main{padding:0;height:100%}
+ .remote{width:100%;height:100%;min-height:0;border-radius:0;box-shadow:none;background:transparent;align-content:center;
+  padding:max(12px,env(safe-area-inset-top)) max(4px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(4px,env(safe-area-inset-left))}
 }
