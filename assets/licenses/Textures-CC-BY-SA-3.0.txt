@@ -1,0 +1,13 @@
+Textures in assets/textures/
+
+solid.png           "Solid" by Hendrik Lammers
+light-aluminum.png  "Light Aluminum" by Atle Mo
+
+Both come from Subtle Patterns (subtlepatterns.com, by Atle Mo), in the transparent
+versions published by Transparent Textures (transparenttextures.com, by Mike Hearn).
+
+Licence: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+https://creativecommons.org/licenses/by-sa/3.0/
+
+The ShareAlike terms apply to these image files and any changes made to them,
+not to the rest of this project's code.

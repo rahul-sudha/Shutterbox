@@ -1,0 +1,15 @@
+# Local design lab and old prototype (kept on disk, not published)
+lab/
+_archive/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Loose working files at the top level (the real ones live in assets/)
+/asfalt-light.png
+/dark_stripes.webp
+/light-aluminum.png
+/solid.png
