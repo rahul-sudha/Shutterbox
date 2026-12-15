@@ -6,7 +6,16 @@ Built around a Sony a6400, styled like a small piece of hardware: latching keys,
 
 **Use it:** [rahul-sudha.github.io/Shutterbox](https://rahul-sudha.github.io/Shutterbox/)
 
+<p align="center">
+  <img src="docs/mockup.webp" alt="ShutterBox running on an iPhone, connected to an a6400 with 12 shots taken" width="100%">
+  <br><sub>Mockup by <a href="https://mockuuups.studio">Mockuuups Studio</a></sub>
+</p>
+
 ## What it does
+
+<p align="center">
+  <img src="docs/chrome.webp" alt="ShutterBox in Chrome on a Mac, before connecting a camera" width="100%">
+</p>
 
 | Mode | What happens |
 |---|---|
@@ -74,6 +83,7 @@ No build step and no dependencies. Serve the folder over HTTPS (Web Bluetooth re
 - **Lucide** icons, ISC
 - Textures **Solid** (Hendrik Lammers) and **Light Aluminum** (Atle Mo) from Subtle Patterns via Transparent Textures, CC BY-SA 3.0
 - Key styling inspired by Teenage Engineering's EP-133 K.O. II
+- Phone mockup photo by [Mockuuups Studio](https://mockuuups.studio), free personal licence. `docs/mockup.webp` is not covered by the MIT licence.
 - Sony Bluetooth remote protocol documented by Greg Leeds and the [freemote](https://github.com/coral/freemote) project
 
 Full licence texts are in `assets/licenses/`.
